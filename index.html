@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text to Morse Code Converter 📡</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-card">
+        <!-- Header -->
+        <header class="app-header">
+            <span class="badge">kikisaja No. 182</span>
+            <h1>📡 TEXT TO MORSE CODE</h1>
+            <p>Ketik kalimatmu dan ubah menjadi sandi titik (.) dan garis (-) secara instan!</p>
+        </header>
+
+        <!-- Form Input Teks -->
+        <div class="input-section">
+            <label for="input-text">Masukkan Teks:</label>
+            <textarea id="input-text" placeholder="Ketik sesuatu di sini... (Contoh: SOS)">KIKI</textarea>
+        </div>
+
+        <!-- Output Kode Morse -->
+        <div class="output-section">
+            <div class="output-header">
+                <label for="morse-output">Hasil Sandi Morse:</label>
+                <div class="action-buttons">
+                    <button type="button" id="btn-play" class="btn-action play">🔊 Putar Audio</button>
+                    <button type="button" id="btn-copy" class="btn-action copy">📋 Salin</button>
+                </div>
+            </div>
+            <textarea id="morse-output" readonly></textarea>
+        </div>
+
+        <!-- Toast Notifikasi -->
+        <div id="toast" class="toast hidden">Kode Morse berhasil disalin! 🚀</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
